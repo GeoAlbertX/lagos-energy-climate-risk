@@ -1,5 +1,7 @@
 # Climate-Risk Screening of Energy Supply Sites and Delivery Routes in Lagos: A Geospatial Prototype for Procurement Decisions
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24686938.svg)](https://doi.org/10.5281/zenodo.24686938)
+
 Which energy-sector sites and supply routes in Lagos are exposed to climate hazards, and what should procurement teams ask of suppliers as a result? This prototype screens 509 energy sites and the main-road delivery network of Lagos State with open satellite and map data. It then turns the results into supplier pre-qualification and contract recommendations.
 
 ## Key findings

@@ -6,6 +6,7 @@ authors:
     given-names: Albert Atta
     orcid: "https://orcid.org/0009-0004-0541-1076"
 version: 1.0.0
+doi: 10.5281/zenodo.24686938
 date-released: 2026-11-30
 license: MIT
 repository-code: "https://github.com/GeoAlbertX/lagos-energy-climate-risk"
