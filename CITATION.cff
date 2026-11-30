@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Climate-Risk Screening of Energy Supply Sites and Delivery Routes in Lagos: A Geospatial Prototype for Procurement Decisions"
+authors:
+  - family-names: Asikpo
+    given-names: Albert Atta
+    orcid: "https://orcid.org/0009-0004-0541-1076"
+version: 1.0.0
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/GeoAlbertX/lagos-energy-climate-risk"
+abstract: >-
+  Geospatial climate-risk screening of 509 energy-sector sites and the
+  main-road delivery network of Lagos State, Nigeria, using open data
+  (OpenStreetMap, MODIS, CHIRPS, Copernicus DEM, JRC GSW, MERIT Hydro).
+  68 sites (13 %) are high or very high risk, and 20 of 22 depots score C
+  or worse. Closing 9 % of low-lying main roads cuts 22 % of fuel stations
+  off from every depot. Results are translated into supplier
+  pre-qualification and contract recommendations.
+keywords:
+  - climate risk
+  - energy sector
+  - procurement
+  - supply chain
+  - road network
+  - Google Earth Engine
+  - Lagos
+  - Nigeria
