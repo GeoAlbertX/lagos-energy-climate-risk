@@ -3,7 +3,7 @@ message: "If you use this work, please cite it as below."
 title: "Climate-Risk Screening of Energy Supply Sites and Delivery Routes in Lagos: A Geospatial Prototype for Procurement Decisions"
 authors:
   - family-names: Asikpo
-    given-names: Albert Atta
+    given-names: A. Albert
     orcid: "https://orcid.org/0009-0004-0541-1076"
 version: 1.0.0
 doi: 10.5281/zenodo.24686938

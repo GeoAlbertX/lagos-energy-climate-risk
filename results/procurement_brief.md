@@ -1,6 +1,6 @@
 # Procurement brief: adding climate-risk evidence to energy-sector sourcing in Lagos
 
-*Albert Atta Asikpo · 30 November 2026 · prototype based on public data*
+*Asikpo A. Albert · 30 November 2026 · prototype based on public data*
 
 ## 1. Why this matters to procurement
 Fuel and power supply in Lagos depends on a small number of depots and grid sites in low, water-side areas. Supplier pre-qualification and contracts usually weigh price, capacity, compliance and track record. Where a supplier's site sits, and which roads its deliveries use, is rarely assessed, even though floods, heavy rain and heat regularly stop deliveries. This brief shows how open satellite and map data can close that gap.

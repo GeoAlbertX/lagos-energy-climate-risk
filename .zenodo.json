@@ -1,7 +1,7 @@
 {
   "title": "Climate-Risk Screening of Energy Supply Sites and Delivery Routes in Lagos: A Geospatial Prototype for Procurement Decisions",
   "upload_type": "software",
-  "creators": [{"name": "Asikpo, Albert Atta", "orcid": "0009-0004-0541-1076"}],
+  "creators": [{"name": "Asikpo, A. Albert", "orcid": "0009-0004-0541-1076"}],
   "description": "Geospatial climate-risk screening of 509 energy-sector sites (fuel stations, depots, substations, power plants) and 3,635 km of main roads in Lagos State, Nigeria, using open data. Five hazards (heat, heavy rain, low elevation, closeness to water, flood-prone terrain) give each site a class from A to E: 68 sites (13 %) are high or very high risk, and 20 of 22 depots score C or worse. A road-network model shows that closing 329 km (9 %) of low-lying main road cuts 84 of 388 fuel stations (22 %) off from every depot. A procurement brief translates the results into supplier pre-qualification, sourcing and contract recommendations. Includes Earth Engine scripts, Python tools, OpenStreetMap extracts, results tables and maps.",
   "license": "MIT",
   "keywords": ["climate risk", "energy sector", "procurement", "supply chain", "road network", "Google Earth Engine", "Lagos", "Nigeria"]

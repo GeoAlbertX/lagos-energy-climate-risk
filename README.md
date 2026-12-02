@@ -38,4 +38,4 @@ Python 3 with pandas, numpy, scipy, rasterio and matplotlib. Run `scripts/01` �
 Public data only: OpenStreetMap (© OpenStreetMap contributors, ODbL), MODIS, CHIRPS, Copernicus DEM, JRC Global Surface Water and MERIT Hydro. No employer or supplier data is used. Code: MIT.
 
 ## Author
-Albert Atta Asikpo · ORCID [0009-0004-0541-1076](https://orcid.org/0009-0004-0541-1076)
+Asikpo A. Albert · ORCID [0009-0004-0541-1076](https://orcid.org/0009-0004-0541-1076)
